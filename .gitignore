@@ -1,0 +1,32 @@
+# Secrets
+.env
+*.key
+*.pem
+monitoring_env
+
+# Runtime data and stats
+data/
+logs/
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Backups
+*.backup
+*.bak
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
